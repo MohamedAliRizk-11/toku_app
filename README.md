@@ -1,20 +1,25 @@
 # 🇯🇵 Toku App
 
-A simple Flutter application designed to help beginners learn Japanese words through audio pronunciation and easy-to-use categories.
+A beginner-friendly Japanese language learning application built with Flutter. Learn essential Japanese vocabulary through visual categories and audio pronunciation.
 
 ## 📱 About The Project
 
-Toku is a beginner-friendly language learning app that helps users explore Japanese vocabulary, learn its meaning in English, and listen to the correct pronunciation.
+Toku helps beginners explore Japanese vocabulary, understand its English meanings, and listen to the correct pronunciation in a simple and interactive way.
 
 ## ✨ Features
 
-- 📚 Browse Japanese words organized into categories.
-- 🔢 Learn Japanese numbers.
-- 👨‍👩‍👧‍👦 Explore family member vocabulary.
-- 🎨 Learn colors in Japanese.
-- 💬 Practice useful Japanese phrases.
-- 🔊 Listen to audio pronunciations.
-- 🌙 Simple and user-friendly interface.
+- 🔢 Learn Japanese Numbers.
+- 👨‍👩‍👧‍👦 Explore Family Members vocabulary.
+- 🎨 Learn Colors in Japanese.
+- 💬 Practice useful Japanese Phrases.
+- 🔊 Listen to Japanese audio pronunciations.
+- 📱 Simple and user-friendly interface.
+
+## 📥 Download
+
+**[⬇️ Download Latest Android APK](https://github.com/MohamedAliRizk-11/toku_app/releases/latest)**
+
+Download the latest release, install the APK on your Android device, and start learning Japanese!
 
 ## 📸 Screenshots
 
@@ -24,6 +29,7 @@ Toku is a beginner-friendly language learning app that helps users explore Japan
 
 - Flutter
 - Dart
+- Material Design
 
 ## 🚀 Getting Started
 
