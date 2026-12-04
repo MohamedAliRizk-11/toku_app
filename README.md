@@ -65,6 +65,13 @@ Download the latest release, install the APK on your Android device, and start l
    flutter run
    ```
 
+## 📥 Download APK
+
+[⬇️ Download Latest Version](https://github.com/MohamedAliRizk-11/toku_app/releases/latest)
+
+Download and install Toku on your Android device!
+
+
 ## 👨‍💻 Author
 
 **Mohamed Ali**
